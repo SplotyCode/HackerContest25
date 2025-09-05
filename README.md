@@ -1,4 +1,4 @@
-# Writeup for Tu Darmstadt CTF  — Hacker Contest (Summer 2025).
+# TU Darmstadt CTF  — Hacker Contest (Summer 2025)
 This repo contains a minimal proof-of-concept exploit plus a write-up explaining the attack chain and reproduction steps.
 
 > [!NOTE]
